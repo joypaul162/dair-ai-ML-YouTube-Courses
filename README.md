@@ -48,6 +48,10 @@ At DAIR.AI we ❤️ open AI education. In this repo, we index and organize some
 - [Machine Learning Engineering for Production (MLOps)](#machine-learning-engineering-for-production-mlops)
 - [MIT Introduction to Data-Centric AI](#mit-introduction-to-data-centric-ai)
 
+**Generative AI Tools and Resources**
+
+- [Pollinations.AI - Free Generative AI Platform](#pollinationsai---free-generative-ai-platform)
+
 **Natural Language Processing**
 
 - [XCS224U: Natural Language Understanding (2023)](#xcs224u-natural-language-understanding-2023)
@@ -601,7 +605,7 @@ To learn modern methods for computer vision:
 - Neural Rendering
 - Efficient Architectures
 
-🔗 [Link to Course](https://www.youtube.com/playlist?list=PL_Z2_U9MIJdNgFM7-f2fZ9ZxjVRP_jhJv)
+🔗 [Link to Course](https://www.youtube.com/playlist?list=PLp-0K3kfddPxRmjgjm0P1WT6H-gTqE8j9)
 
 ## Deep Learning for Computer Vision (neuralearn.ai)
 
@@ -893,3 +897,24 @@ Reach out on [Twitter](https://twitter.com/omarsar0) if you have any questions.
 If you are interested to contribute, feel free to open a PR with a link to the course. It will take a bit of time, but I have plans to do many things with these individual lectures. We can summarize the lectures, include notes, provide additional reading material, include difficulty of content, etc.
 
 You can now find ML Course notes [here](https://github.com/dair-ai/ML-Course-Notes).
+
+## Pollinations.AI - Free Generative AI Platform
+
+While not a course, Pollinations.AI is an essential resource for students learning about generative AI:
+
+- **No signup required** - Start experimenting immediately without creating accounts
+- **No API key needed** - Eliminate barriers to learning
+- **Free to use** - Unlimited access to state-of-the-art generative models
+- **Multiple modalities** - Text generation, image generation, and audio synthesis
+- **OpenAI-compatible API** - Learn industry-standard interfaces
+- **Educational focus** - Perfect for students and educators
+
+Pollinations.AI allows students to:
+- Experiment with text-to-image generation using models like Stable Diffusion and SDXL
+- Test and compare different prompt engineering techniques
+- Integrate generative AI into their projects with simple API calls
+- Understand how foundation models work through practical experimentation
+
+🔗 [Link to Platform](https://pollinations.ai)
+
+🔗 [API Documentation](https://github.com/pollinations/pollinations/wiki)
